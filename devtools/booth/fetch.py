@@ -1,11 +1,11 @@
-# Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later
 """Fill a booth's game directory with what the pack plays with where it touches armour.
 
     uv run --no-project python devtools/booth/fetch.py [--gpu] [pack-url]
 
 - run/booth (the default) is the automated booth, in software on Xephyr: shaders off, Pixlli left out
   (an atlas that size is past llvmpipe).
-- run/gpubooth (--gpu) is the photographs', on the 4070: Iris and Complementary with Rusty's own
+- run/gpubooth (--gpu) is the photographs', on the 4070: Iris and Complementary with the players'
   settings (LabPBR), Pixlli 128x, the light the kits are judged in (D-0002).
 
 Both carry the mods that fight over armour and hands:
@@ -15,9 +15,9 @@ Both carry the mods that fight over armour and hands:
 - Set It Down (armour set down on a stand of its own), Serfdom (villagers in armour).
 
 Mods and packs come from the published pack on the Mod Hub, checked against its sha1s; override jars
-and folders from its overrides. Fresh Animations and its player extension are Rusty's own additions,
-not the pack's, and are copied from his Prism instance, for the booth alone. Then the options and
-Iris's settings are written, the resource packs in the order Rusty's game has them.
+and folders from its overrides. Fresh Animations and its player extension are a player's own additions,
+not the pack's, and are copied from the local Prism instance, for the booth alone. Then the options and
+Iris's settings are written, the resource packs in the order the players' games have them.
 """
 import hashlib
 import io

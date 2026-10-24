@@ -2,7 +2,7 @@
 
     uv run --no-project --with numpy --with pillow python devtools/art/measure.py [pixlli.zip]
 
-Reads Rusty's own copy of Pixlli 128x (personal use; by default the one in his Prism instance) and
+Reads a licensed personal copy of Pixlli 128x (by default the one in the local Prism instance) and
 writes devtools/art/pixlli-style.json: for each material class, scalars and a palette of at most
 eight colours -- no image, crop, trace or downscale. The painter (devtools/art/kitlib) never imports
 this file and never opens Pixlli; it reads only the numbers, and a test holds it to that.
@@ -18,7 +18,7 @@ Per texture, over its opaque pixels:
 - from the _n map: the mean tilt of the normal in degrees, the median ambient occlusion (0 to 1), and
   the 5th percentile of height (0 to 1).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -39,7 +39,7 @@ T = "assets/minecraft/textures/"
 
 # class name -> texture path under textures/
 CLASSES = {
-    # What the kits must sit among, judged beside in game (nfx's §9).
+    # What the kits must sit among, judged beside in game (the brief's §9).
     "stone": "block/stone", "oak_planks": "block/oak_planks", "smooth_stone": "block/smooth_stone",
     "cobblestone": "block/cobblestone", "dirt": "block/dirt", "coarse_dirt": "block/coarse_dirt",
     # Materials the kits are made of.

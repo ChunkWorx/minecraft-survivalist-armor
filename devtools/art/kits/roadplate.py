@@ -1,4 +1,4 @@
-"""Roadplate: a breastplate cut out of a road sign, bolted over a padded undersuit (nfx's §6; the grey
+"""Roadplate: a breastplate cut out of a road sign, bolted over a padded undersuit (the brief's §6; the grey
 figure of the reference, §3).
 
 Bolted sheet-metal plate over padding. A boxy welded helmet with a welding visor flipped up on its
@@ -9,7 +9,7 @@ plate. Mismatched shoulders -- two stacked plates on the left, a leather cap on 
 mismatched bracers and knees. The material shows as the plates: cut steel on iron, teal composite on
 diamond (D-0001).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -31,7 +31,7 @@ LOOKS = {
     "steel": steel(),
     "cloth": cloth("#85847d", variation=0.03),
 }
-PALETTE = "iron"  # the armour it is designed toward first (nfx's §6); the preview is drawn in it
+PALETTE = "iron"  # the armour it is designed toward first (the brief's §6); the preview is drawn in it
 DUST = 1.0
 
 

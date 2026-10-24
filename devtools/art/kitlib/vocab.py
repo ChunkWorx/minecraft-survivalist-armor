@@ -1,4 +1,4 @@
-"""vocab: the shared vocabulary's shapes (nfx's §5 and §8.1), as cubes on a kit.
+"""vocab: the shared vocabulary's shapes (the brief's §5 and §8.1), as cubes on a kit.
 
 What ties seven different builds into one set is vocabulary, not geometry: each kit has a respirator,
 lenses, a bandolier from right shoulder to left hip with its cases, pouches that hang off the
@@ -15,7 +15,7 @@ chest piece; boots stop at y 6.6, where knee pads and coat skirts begin, and bel
 legs stay within 2.6 of the leg's centre and the boots stand outside 2.75; a helmet's hood sits round
 the collar. And every kit keeps one envelope (D-0007), so none is bulkier than the set allows.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -92,7 +92,7 @@ def along(kit: Kit, piece: str, part: str, name: str, start: tuple[float, float]
 def cases(kit: Kit, piece: str, part: str, name: str, start: tuple[float, float], end: tuple[float, float], z0: float,
           depth: float, at: list[float], size: tuple[float, float], **kw) -> list[Cube]:
     """effects: adds a case at each fraction `at` of the way from start to end, standing `depth` off z0, turned with the
-    strap; clustered, never evenly spaced (nfx's §7)."""
+    strap; clustered, never evenly spaced (the brief's §7)."""
     (sx, sy), (ex, ey) = start, end
     angle = math.degrees(math.atan2(ey - sy, ex - sx))
     out = []
@@ -147,7 +147,7 @@ def cylinder(kit: Kit, piece: str, part: str, name: str, centre: tuple[float, fl
 def ring(kit: Kit, piece: str, part: str, name: str, centre: tuple[float, float, float], radius: float, thickness: float, axis: str,
          **kw) -> list[Cube]:
     """effects: adds a coil of hose or cable as a square ring of four bars round `axis` (x, y or z) through `centre`,
-    `radius` out to its outer edge, its bars `thickness` thick (nfx's §6: Hazmat's coiled hoses)."""
+    `radius` out to its outer edge, its bars `thickness` thick (the brief's §6: Hazmat's coiled hoses)."""
     c = list(centre)
     i = "xyz".index(axis)
     a, b = [j for j in range(3) if j != i]  # the ring's plane

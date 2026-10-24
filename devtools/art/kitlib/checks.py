@@ -3,7 +3,7 @@
 The kit tests (devtools/art/tests) hold every kit to these; they live here so a kit's author can run
 them on a kit in progress (`visibility(kit)` lists what is buried).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

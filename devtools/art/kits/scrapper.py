@@ -1,5 +1,5 @@
 """Scrapper: chain-link fence cut into panels and wired onto a work jacket; a half-face twin-cartridge
-respirator (nfx's §6). The weave is diamonds, never rings: that is what keeps it from reading medieval.
+respirator (the brief's §6). The weave is diamonds, never rings: that is what keeps it from reading medieval.
 
 A knit cap over a balaclava, a cage of chain-link hung from a bar under its brim before the
 goggles, and the respirator's two cartridges angled out from the jaw. The dark jacket carries a cut
@@ -9,7 +9,7 @@ right a leather cap and a chain-link bracer bound with wire. A canister on the b
 right shoulder. The panels are the base material: steel fence on iron, brass on gold, teal composite
 on diamond (D-0001), and so are the scrap plates.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ LOOKS = {
     "pouch": canvas("#4e4a3c"),
     "case": canvas("#55533f", variation=0.08),
 }
-PALETTE = "chainmail"  # the armour it is designed toward first (nfx's §6); the preview is drawn in it
+PALETTE = "chainmail"  # the armour it is designed toward first (the brief's §6); the preview is drawn in it
 DUST = 1.0
 
 

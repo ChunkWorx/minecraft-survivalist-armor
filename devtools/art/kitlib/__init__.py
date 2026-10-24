@@ -3,5 +3,5 @@
 Nothing here reads Pixlli. The painter's calibration is devtools/art/pixlli-style.json, numbers only,
 written by devtools/art/measure.py; tests/test_wall.py holds both rules.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """

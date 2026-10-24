@@ -1,6 +1,6 @@
 /*
  * Survivalist Armor - craftable cosmetic armour kits, applied at the smithing table.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -37,7 +37,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.armortrim.ArmorTrim;
 
 /**
- * A kitted chestplate's sleeve on your own arm in first person (D-0001, nfx's §13). The game draws
+ * A kitted chestplate's sleeve on your own arm in first person (D-0001, the brief's §13). The game draws
  * your arm and its sleeve and no armour; this draws the chestplate's arm part after the sleeve, on
  * the same pose, so it follows the swing: the kit's sleeve alone, trim and glint included, with
  * nothing strapped on it -- bracers, gloves, tape, the shoulder stood in the way down your own arm

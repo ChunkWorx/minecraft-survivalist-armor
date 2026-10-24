@@ -6,7 +6,7 @@ Renders from the kit as built (its project and textures under src/main/resources
 reads the faces back from the project, so what it shows is what the mod reads. Writes
 build/art/<kit>-look-<yaw>-<pitch>.png.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

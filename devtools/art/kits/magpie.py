@@ -1,5 +1,5 @@
 """Magpie: brass busbar, copper pipe and contacts stripped out of a substation, mounted on a worker's
-coat (nfx's §6). Gold's answer: gold becomes brass hardware on a work coat, the least saturated thing
+coat (the brief's §6). Gold's answer: gold becomes brass hardware on a work coat, the least saturated thing
 in the lineup at a glance, its material showing only when you look (§6).
 
 A lineman's blue-grey coat. Four bent busbar strips across the chest as lamellar, held on by webbing;
@@ -10,7 +10,7 @@ filter. A copper fuse cartridge on the hip and an insulated cable up the chest. 
 tape on the right arm only. "11KV" sprayed on the back. Brass on gold, cut steel on iron, teal
 composite on diamond: the busbar is the base material wherever it goes (D-0001).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -37,7 +37,7 @@ LOOKS = {
     "glass": glass(),
     "steel": steel(),
 }
-PALETTE = "gold"  # the armour it is designed toward first (nfx's §6); the preview is drawn in it
+PALETTE = "gold"  # the armour it is designed toward first (the brief's §6); the preview is drawn in it
 DUST = 1.0
 
 

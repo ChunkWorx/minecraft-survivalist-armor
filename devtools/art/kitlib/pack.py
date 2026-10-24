@@ -1,4 +1,4 @@
-"""pack: lay a kit's faces out on its two textures, eight pixels to a model unit (nfx's §7: 128x).
+"""pack: lay a kit's faces out on its two textures, eight pixels to a model unit (the brief's §7: 128x).
 
 Garment faces on the garment canvas, material faces on the material sheet; shelves, tallest first,
 two pixels of padding round each so filtering at a distance takes a face's own colour, never a
@@ -6,7 +6,7 @@ neighbour's. Each sheet's width is fixed, its height the next multiple of sixtee
 four mipmap levels need, and no more (a power of two doubled Duster's garment). The kits' own atlas
 (D-0008) stitches without mipmaps, so the rounding costs a few rows a sheet there and nothing else.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

@@ -9,7 +9,7 @@ rectangle's top-left. A face another unturned cube on the same piece and part co
 culled exactly as the mod culls it (domain/KitMesh.covered), and written without a texture so the
 game never draws a face nobody painted.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ BODY = {
     "left_leg": ((-0.1, 0.0, -2.0), (3.9, 12.0, 2.0)),
 }
 
-PX = 8  # texture pixels to a model unit: 128 to a block, Pixlli's density (nfx's §7)
+PX = 8  # texture pixels to a model unit: 128 to a block, Pixlli's density (the brief's §7)
 REACH = 0.01
 SEE_THROUGH = {"mesh"}  # chain-link: what is behind it shows through its holes, so it hides nothing (Materials.java)
 SLACK = 1e-6

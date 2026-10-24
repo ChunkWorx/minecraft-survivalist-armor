@@ -7,7 +7,7 @@ issueTrackerURL="https://github.com/the-rusty-shackleford/minecraft-survivalist-
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="Rusty Shackleford, nfx"
+authors="Chunkworks"
 description='''
 Craftable cosmetic armour kits. Apply a kit to any armour piece at the smithing table, as you would
 a trim, and the piece is drawn as a remodelled scavenger's version of itself: straps, plates,

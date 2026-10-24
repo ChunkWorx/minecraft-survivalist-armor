@@ -1,11 +1,11 @@
-"""The seven kits as nfx's spec needs them (§5, §8) and as they must fit together (devtools/art/kitlib/vocab.py).
+"""The seven kits as the brief needs them (§5, §8) and as they must fit together (devtools/art/kitlib/vocab.py).
 
 Partitions: each kit; each piece; a cube upright or turned; a cube on the body, an arm or a leg; above or
 below each interface line; a garment cube or a material-sheet cube; chain-link or solid; for the envelope
 (D-0007), each side of the part a cube rides on, the left arm or the right, an arm cube wholly above the
 shoulder line or reaching below it, a body cube between the swing heights or clear of them.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -61,7 +61,7 @@ def test_every_garment_cube_has_a_look_and_every_kit_a_palette(made):
 
 
 def test_every_piece_is_dressed_and_within_budget(made):
-    # nfx's §8 and the plan's performance line: a fully kitted mob is about 160 cubes.
+    # the brief's §8 and the plan's performance line: a fully kitted mob is about 160 cubes.
     _, kit = made
     for piece, parts in PIECES.items():
         n = kit.count(piece)
@@ -213,7 +213,7 @@ def test_helmets_legs_and_boots_keep_to_the_envelope(made):
 
 
 def test_the_shared_vocabulary_is_all_there(made):
-    # nfx's §5: a respirator or sealed mask, lenses, one or two hazard placements, a bandolier of four to six
+    # the brief's §5: a respirator or sealed mask, lenses, one or two hazard placements, a bandolier of four to six
     # cases, two pouches or more on the chest and one on the legs, a hose, exactly one stencil.
     module, kit = made
     helmet = [c for c in kit.cubes if c.piece == "helmet"]
@@ -238,7 +238,7 @@ def test_the_shared_vocabulary_is_all_there(made):
 
 
 def test_nothing_mirrors(made):
-    # nfx's §5: heavy left shoulder, light right; bracers that don't match. The right arm, mirrored, is not the left.
+    # the brief's §5: heavy left shoulder, light right; bracers that don't match. The right arm, mirrored, is not the left.
     _, kit = made
     def boxes(part, flip):
         out = set()

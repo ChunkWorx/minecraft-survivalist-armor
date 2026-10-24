@@ -1,5 +1,5 @@
 """Hazmat: a sealed, quilted chemical suit, a boxy hood with a round side filter, a bedroll and a canister
-on the back, coiled hoses (nfx's §6; the yellow figure of the reference, §3).
+on the back, coiled hoses (the brief's §6; the yellow figure of the reference, §3).
 
 The suit is the one garment free of the saturation cap: a hazmat suit is hazard yellow, the same
 exception §7 makes for hazard tape. The hood is a box, sealed at the neck, its window framed; the
@@ -10,7 +10,7 @@ shoulder), a canister under it on the right, and two coils of hose hung flat on 
 runs up over the left shoulder on the harness to the hood. The material shows as the hardware: the
 window's frame, the filter, the canister, the buckle and a toe cap (D-0001).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ LOOKS = {
     "case": canvas("#55553f", variation=0.08),
     "steel": steel(),
 }
-PALETTE = "iron"  # the armour it is designed toward first (nfx's §6); the preview is drawn in it
+PALETTE = "iron"  # the armour it is designed toward first (the brief's §6); the preview is drawn in it
 DUST = 1.0
 
 

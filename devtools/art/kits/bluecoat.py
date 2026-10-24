@@ -1,5 +1,5 @@
 """Bluecoat: a pre-collapse hardsuit, pale institutional teal scuffed toward grey, with leather, webbing and
-wood slats lashed over it by whoever scavenged it; a tank and hose over the shoulder (nfx's §6).
+wood slats lashed over it by whoever scavenged it; a tank and hose over the shoulder (the brief's §6).
 Diamond's answer: diamond becomes a faded hardsuit under scavenged leather, only reading as its
 material when you look (§6).
 
@@ -10,7 +10,7 @@ undersuit with a shell forearm on the right, the left forearm splinted with thre
 A tank slung slant on the back, its ribbed hose over the right shoulder to the helmet. A leather cap on
 the right shoulder, the heavy shell on the left. Webbing bandolier, leather lashing round the chest.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -34,7 +34,7 @@ LOOKS = {
     "case": canvas("#4e4b3a"),
     "steel": steel(),
 }
-PALETTE = "diamond"  # the armour it is designed toward first (nfx's §6); the preview is drawn in it
+PALETTE = "diamond"  # the armour it is designed toward first (the brief's §6); the preview is drawn in it
 DUST = 0.9
 
 

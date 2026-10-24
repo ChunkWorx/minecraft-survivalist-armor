@@ -1,6 +1,6 @@
 /*
  * Survivalist Armor - craftable cosmetic armour kits, applied at the smithing table.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -21,7 +21,7 @@ import java.util.Locale;
 import net.minecraft.resources.ResourceLocation;
 
 /**
- * The kits (D-0001, nfx's §6). Each is an item, a template for the smithing table, and a look: a
+ * The kits (D-0001, the brief's §6). Each is an item, a template for the smithing table, and a look: a
  * Blockbench project and its textures in {@code assets/survivalistarmor/survivalistarmor/kits/}. A
  * new kit is a constant here plus its data: its look, its recipes, its names.
  */

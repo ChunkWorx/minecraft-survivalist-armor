@@ -1,4 +1,4 @@
-"""Duster: a canvas work coat over cut hide, a big collar, a face rag and welding goggles (nfx's §6; the
+"""Duster: a canvas work coat over cut hide, a big collar, a face rag and welding goggles (the brief's §6; the
 brown figure of the reference, §3). The crudest kit: its lenses are dead flat, its respirator a rag.
 
 A deep hood whose drape lies over the shoulders: that drape is the big collar. It belongs to the hood,
@@ -10,7 +10,7 @@ hide mantle with a cut sheet riveted on top, and a sheet bracer; the right arm o
 coat's skirts hang from the hips to the knee on the leggings. Tall boots, a spur on the right heel.
 The material shows as the cut sheet: the pauldron, the bracer, a knee, a toe cap and the buckle (D-0001).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -35,7 +35,7 @@ LOOKS = {
     "rubber": rubber("#2a2724"),
     "steel": steel(),
 }
-PALETTE = "leather"  # the armour it is designed toward first (nfx's §6); the preview is drawn in it
+PALETTE = "leather"  # the armour it is designed toward first (the brief's §6); the preview is drawn in it
 DUST = 1.15
 
 

@@ -1,4 +1,4 @@
-"""The kits' textures as the mod and the shaders read them (D-0001, D-0002; nfx's §7 and §9).
+"""The kits' textures as the mod and the shaders read them (D-0001, D-0002; the brief's §7 and §9).
 
 LabPBR: _n is the normal's x and y in red and green, occlusion in blue, height in alpha (here 0.8 to 1);
 _s is smoothness in red, F0 in green (0-229 a dielectric, 230 and up a named metal: 230 iron, 231 gold,
@@ -10,7 +10,7 @@ what a kit marks exempt.
 Partitions: each kit; garment and each palette's material sheet; albedo, _n and _s; a lit kit or not;
 painted face exempt or not.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

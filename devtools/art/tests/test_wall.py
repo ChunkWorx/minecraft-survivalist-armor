@@ -1,10 +1,10 @@
 """The clean-room wall (D-0002): Pixlli is measured into numbers, and nothing that paints a kit ever reads it.
 
-measure.py alone opens Pixlli (Rusty's own copy, for personal use as its license allows) and writes
+measure.py alone opens Pixlli (a personal copy, for personal use as its license allows) and writes
 pixlli-style.json; the painter reads only that file. These tests hold the wall from both sides: no art
 module imports the measurer or names a pack file, and the style file holds statistics, never pixels.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

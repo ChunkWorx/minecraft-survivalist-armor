@@ -9,7 +9,7 @@ Then the kits' atlas's list of every kit's sprites, each kit template's icon (it
 its maps), the scrap slot's ghost, and a preview sheet per kit in build/art/: the front, both sides,
 the back and a three-quarter view on a body, in the armour the kit is designed toward first.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

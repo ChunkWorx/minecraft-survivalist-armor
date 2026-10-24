@@ -6,7 +6,7 @@ as the game's entity light falls. The body under the kit is drawn plain, so how 
 shows. Views are yaw:pitch (yaw 0 looks at the figure's front from +z; 90 at its left side, from
 +x; 180 its back; 270 its right side).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

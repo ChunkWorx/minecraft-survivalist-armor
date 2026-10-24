@@ -1,6 +1,6 @@
-"""font: a 5x7 block capital font for sprayed stencils and road-sign lettering (nfx's §5: one stencil per kit).
+"""font: a 5x7 block capital font for sprayed stencils and road-sign lettering (the brief's §5: one stencil per kit).
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

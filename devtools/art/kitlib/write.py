@@ -4,7 +4,7 @@
     assets/survivalistarmor/textures/kit/<kit>/garment.png, garment_n.png, garment_s.png
     assets/survivalistarmor/textures/kit/<kit>/material_<palette>.png, _n.png, _s.png  (one per palette)
 
-LabPBR (nfx's §9): _n is the tangent-space normal in red and green (OpenGL's: green up the texture),
+LabPBR (the brief's §9): _n is the tangent-space normal in red and green (OpenGL's: green up the texture),
 ambient occlusion in blue, height in alpha; _s is perceptual smoothness in red, F0 in green (0-229 a
 dielectric's reflectance, 230 and up a named metal), porosity in blue (0-64), emission in alpha
 (0-254; 255 is none). Between faces, each face's colours are spread into its padding so filtering
@@ -14,7 +14,7 @@ The project names the garment and the iron sheet by their paths beside it, so Bl
 it from the resources shows the kit as painted; the mod reads only the PNGs (its per-texture UV sizes
 are the PNGs' sizes). Embedding them doubled each kit's weight in the jar.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

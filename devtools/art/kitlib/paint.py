@@ -1,10 +1,10 @@
-"""paint: a kit's textures, painted face by face from its geometry (nfx's §7 and §9; D-0002).
+"""paint: a kit's textures, painted face by face from its geometry (the brief's §7 and §9; D-0002).
 
 Every face is painted in passes, all from what the face is and where it sits, nothing drawn by hand:
 
 1. its material's base and pattern -- canvas twill, quilting, hide grain, webbing weave, brushed or
    dented metal, chain-link, wood grain, glass, glow -- with a colour shift per cube (panel to panel);
-2. the near-outline nfx's reference reads by (§3.3): a dark rim at every face's edge, which is a
+2. the near-outline the reference reads by (§3.3): a dark rim at every face's edge, which is a
    cube's edge, with wear just inside it -- bright on hard materials, frayed on cloth -- where the edge
    is not tucked against something;
 3. ambient occlusion from the geometry itself, rays cast at the kit's other cubes and the body: grime
@@ -21,7 +21,7 @@ and porosity beside colour, from which the LabPBR maps are written (write.py).
 Calibration is Pixlli's measured numbers (style.py): its environment's value band, its grain, its
 rim, its normals' tilt. No pixel of Pixlli is read.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ class Look:
     smooth, f0, porosity: its LabPBR response (smoothness 0-1; F0 as LabPBR stores it; porosity 0-64).
     variation: how much its panels differ; rim: its outline's darkness; wear: how worn its edges are;
     relief: how deep its pattern is; emission: 1-254 to glow (lens_lit), 0 not; exempt: free of the
-    saturation cap (nfx's two exceptions: hazard yellow and lens glow).
+    saturation cap (the brief's two exceptions: hazard yellow and lens glow).
     """
     kind: str
     colour: tuple[float, float, float]
@@ -390,7 +390,7 @@ def pattern(kind: str, h: int, w: int, rng: np.random.Generator, along_u: bool) 
         lum += 0.06 * (g - 0.5) + 0.03 * low
         ht += 0.3 * (g - 0.5)
     elif kind == "mesh":
-        # Chain-link: two families of diagonal wires, a diamond weave, holes between (nfx's §6: not rings).
+        # Chain-link: two families of diagonal wires, a diamond weave, holes between (the brief's §6: not rings).
         # Diamonds a block and a half across and two-pixel wire, so the weave still reads at arm's length.
         p = 12
         a = (xx + yy) % p
@@ -549,7 +549,7 @@ class Painter:
     # --- decals ---------------------------------------------------------------------------------
 
     def _hazard(self, face, h, w, colour, ht, rng):
-        """Hazard stripes, 45 degrees, peeling: a corner lifted, a torn edge (nfx's §5 and §7: never clean)."""
+        """Hazard stripes, 45 degrees, peeling: a corner lifted, a torn edge (the brief's §5 and §7: never clean)."""
         yy, xx = np.mgrid[0:h, 0:w]
         period = 8
         stripe = ((xx + yy) // (period // 2)) % 2 == 0

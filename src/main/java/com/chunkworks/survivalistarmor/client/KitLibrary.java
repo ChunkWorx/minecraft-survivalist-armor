@@ -1,6 +1,6 @@
 /*
  * Survivalist Armor - craftable cosmetic armour kits, applied at the smithing table.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -45,7 +45,7 @@ import org.slf4j.LoggerFactory;
 
 /**
  * Every kit's look in every resource pack, read once per reload, F3+T included, so a kit is changed
- * without a recompile (D-0001, nfx's §8). {@code assets/<ns>/survivalistarmor/kits/<name>.bbmodel}
+ * without a recompile (D-0001, the brief's §8). {@code assets/<ns>/survivalistarmor/kits/<name>.bbmodel}
  * is the look of kit {@code <ns>:<name>}. Beside the kits:
  * {@code survivalistarmor/palettes.json}, which palette an armour material takes, layered pack over
  * pack; and {@code survivalistarmor/display/<piece>.json}, how a kitted piece stands as an item in

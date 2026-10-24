@@ -1,4 +1,4 @@
-"""recipes.py: write the kits' recipes and names (D-0001, nfx's §6: scrap and hardware, not treasure).
+"""recipes.py: write the kits' recipes and names (D-0001, the brief's §6: scrap and hardware, not treasure).
 
     uv run --no-project python devtools/data/recipes.py
 
@@ -7,7 +7,7 @@ template and its material do), and its smithing recipe (the kit, any piece of ar
 as the cost). One removal recipe: a kitted piece and shears. And the English names. The tables
 below are the whole of it; the files are written from them.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

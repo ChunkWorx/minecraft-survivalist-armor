@@ -1,6 +1,6 @@
 /*
  * Survivalist Armor - craftable cosmetic armour kits, applied at the smithing table.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -144,7 +144,7 @@ public final class SurvivalistBooth {
         }
         Minecraft mc = Minecraft.getInstance();
         if (!muted) {
-            // Silent from the first tick: Rusty listens to music while these run.
+            // Silent from the first tick: someone may be listening to music while these run.
             mc.options.getSoundSourceOptionInstance(net.minecraft.sounds.SoundSource.MASTER).set(0.0);
             muted = true;
         }
@@ -326,14 +326,14 @@ public final class SurvivalistBooth {
             level.addFreshEntity(drop);
         }
         // The crew: the seven kits in a row south of everything, each in the armour it is designed toward first, as
-        // nfx's reference image lines its figures up. Photographed in both booths: the software booth's pictures carry
+        // the reference image lines its figures up. Photographed in both booths: the software booth's pictures carry
         // no Pixlli pixel and are the ones published (the wiki; D-0002), the GPU booth's are for review.
         for (int i = 0; i < LINEUP.length; i++) {
             ResourceLocation kit = ResourceLocation.fromNamespaceAndPath("survivalistarmor", LINEUP[i].kit());
             Item[] set = LINEUP[i].set();
             stand(level, -7.5 + i * 2.5, 14.5, kitted(set[0], kit), kitted(set[1], kit), kitted(set[2], kit), kitted(set[3], kit));
         }
-        // The cave: a closed stone room east of everything, one lantern, a stand in the booth's kit (nfx's §17: side-on
+        // The cave: a closed stone room east of everything, one lantern, a stand in the booth's kit (the brief's §17: side-on
         // photographs in daylight and in a cave).
         fill(level, 28, 0, -2, 33, 4, 3, Blocks.STONE);
         fill(level, 29, 0, -1, 32, 3, 2, Blocks.AIR);

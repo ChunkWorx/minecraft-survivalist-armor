@@ -9,7 +9,7 @@ figure's front red, its back blue, its right (-x) green, its left (+x) yellow, u
 black -- so a photograph shows at once whether anything is turned or mirrored. Each palette's
 material sheet is one flat colour.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

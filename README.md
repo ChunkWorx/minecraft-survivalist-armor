@@ -4,13 +4,13 @@ Craftable cosmetic armour kits for NeoForge 1.21.1, both sides. A kit is a smith
 applied at the smithing table to any armour piece, as a trim is, it changes how the piece is drawn,
 to a remodelled scavenger's version of itself (straps, plates, pouches, respirators, all real
 geometry with 128x LabPBR textures). It never changes what the piece does: armour points,
-durability, enchantments, name, dye and trim are kept, and a trim still shows on top. From nfx's
+durability, enchantments, name, dye and trim are kept, and a trim still shows on top. From the
 spec (`knowledge/sources/ARMOR-MOD-SPEC.md`); the design is in `knowledge/decisions/`, the state of
 the work in `knowledge/PROJECT.md`.
 
 ## The seven kits
 
-| Kit | Idea (nfx's §6) | Designed toward | Smithing scrap |
+| Kit | Idea (the brief's §6) | Designed toward | Smithing scrap |
 |---|---|---|---|
 | Roadplate | a breastplate cut from a road sign, bolted over padding; welding visor | iron | iron nugget |
 | Magpie | brass busbar and copper from a substation on a lineman's coat; hard hat | gold | copper ingot |
@@ -47,7 +47,7 @@ its copying item makes two). The recipes are written by `devtools/data/recipes.p
 - **Material.** A kit's metal parts take the piece's material through `palettes.json` (armour
   material id → palette, `neutral` for anything unnamed): cut steel on iron, brass on gold, teal
   composite on diamond, dark alloy on netherite, wire steel on chainmail, hide on leather (which a
-  dye tints), scute on turtle, and nfx's galestone and voidsteel (D-0005).
+  dye tints), scute on turtle, and the brief's galestone and voidsteel (D-0005).
 - **Textures.** Every kit's garment and one material sheet per palette, each with `_n` and `_s`,
   are `single` sprites on the kits' own atlas, `survivalistarmor:textures/atlas/kits.png` (D-0008):
   one copy for worn, first person and items; Iris and Complementary read their maps there. On the
@@ -70,7 +70,7 @@ pieces: top folder the piece (`helmet`, `chestplate`, `leggings`, `boots`), the 
 ## Art (devtools/art)
 
 The kits are written in Python (`kits/<kit>.py`) over `kitlib`: geometry in the Blockbench frame,
-the shared vocabulary at nfx's depths (`vocab.py`), packing at eight pixels a unit, procedural
+the shared vocabulary at the brief's depths (`vocab.py`), packing at eight pixels a unit, procedural
 painting (`paint.py`), palettes, the writer of projects, textures and LabPBR maps, previews and the
 template icons.
 
@@ -80,13 +80,13 @@ uv run --no-project --with numpy --with pillow python -I devtools/art/look.py <k
 ```
 
 **The clean-room wall (D-0002).** Pixlli's licence forbids sharing derivatives, so the art matches
-it by measurement only: `measure.py` reads Rusty's own copy and writes numbers to
+it by measurement only: `measure.py` reads a licensed personal copy and writes numbers to
 `pixlli-style.json`; nothing that paints reads Pixlli. `tests/test_wall.py` holds the wall.
 
 **The art tests** (`devtools/art/tests`, run by `./gradlew check` as `artTests`) hold every kit to
 the interfaces that let pieces of different kits mix (D-0004, moved in by D-0007), one envelope of
 how far anything may stand off the body (D-0007: sleeves 0.5, bracers 1.0, the shoulders, 3.0 before
-and behind the torso, nothing where the arms swing; the constants in `kitlib/vocab.py`), nfx's shared
+and behind the torso, nothing where the arms swing; the constants in `kitlib/vocab.py`), the brief's shared
 vocabulary, a heavy left shoulder, a budget of 40 cubes a piece, no cube buried, and the textures to
 LabPBR's channels.
 
@@ -120,4 +120,4 @@ fetches. `check` runs:
 
 ## Licence
 
-AGPL-3.0-or-later. Copyright 2026 Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright 2026 Chunkworks.

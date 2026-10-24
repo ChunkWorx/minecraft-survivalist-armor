@@ -1,5 +1,5 @@
 """Blacklung: black lames and scrap, lit orange lenses, a full gas mask, hazard shoulders, an ammo
-bandolier (nfx's §6; the dark figure of the reference, §3: near-black that still has readable form).
+bandolier (the brief's §6; the dark figure of the reference, §3: near-black that still has readable form).
 
 A dark hood pulled over a full gas mask, two orange lenses lit in it, a snout filter, its hose
 hanging. A dark coat under overlapping lames, the upper lame over the lower as plates are hung,
@@ -8,7 +8,7 @@ plated and hazard-striped, the left heavier by a second lame. Brass cartridges c
 bandolier. Lames over the left forearm, a leather wrap on the right. A canister at the hip, its hose
 up the chest.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ LOOKS = {
     "pouch": canvas("#38352c"),
     "steel": steel("#5d5f61"),
 }
-PALETTE = "netherite"  # the armour it is designed toward first (nfx's §6); the preview is drawn in it
+PALETTE = "netherite"  # the armour it is designed toward first (the brief's §6); the preview is drawn in it
 DUST = 0.85
 
 

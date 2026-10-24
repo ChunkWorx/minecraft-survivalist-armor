@@ -8,7 +8,7 @@ baked in), _s straight from the kit's own _s (what the faces are made of), _n th
 picture's own frame (x right, y up), occlusion full, height from nearness. A darker rim outlines the
 silhouette as the game's item sprites are outlined.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 

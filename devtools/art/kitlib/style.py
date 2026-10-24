@@ -3,7 +3,7 @@
 The one thing the painter knows of Pixlli is this file: scalars and palettes of at most eight
 colours per material class (D-0002). It never opens the pack.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ import numpy as np
 STYLE_FILE = Path(__file__).resolve().parents[1] / "pixlli-style.json"
 CLASSES: dict = json.loads(STYLE_FILE.read_text())["classes"]
 
-# nfx's §7: nothing darker than this, nothing lighter.
+# the brief's §7: nothing darker than this, nothing lighter.
 FLOOR = np.array([0x14, 0x12, 0x0E]) / 255.0
 CEILING = np.array([0xE2, 0xDA, 0xC8]) / 255.0
 # The one colour constant across the kits (§5), over its near-black.

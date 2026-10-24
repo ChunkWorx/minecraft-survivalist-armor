@@ -1,6 +1,6 @@
 /*
  * Survivalist Armor - craftable cosmetic armour kits, applied at the smithing table.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -34,7 +34,7 @@ import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
 /**
- * A kit changes how a piece looks and nothing else (D-0001, nfx's §2), and travels with the piece to
+ * A kit changes how a piece looks and nothing else (D-0001, the brief's §2), and travels with the piece to
  * every player.
  *
  * <p>Partitions: every armour material's piece, every slot; what could differ (the item, its name,
