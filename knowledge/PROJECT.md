@@ -16,7 +16,7 @@ stats, name, enchantments and trim. Chunkworks, AGPL-3.0-or-later, `com.chunkwor
 both sides.
 
 - **The brief.** nfx's two reference images are kept outside this public repo, in
-  `minecraft mods/tools/reference/survivalist-armor/`. `reference-crew.webp` is the brief; where it
+  `chunkworx/tools/reference/survivalist-armor/`. `reference-crew.webp` is the brief; where it
   and the spec disagree, the image wins (Hazmat's strong yellow and wrapped forearms, Duster's
   hood with the face in shadow, Scrapper's diamond weave).
 - **The plan.** `~/.claude/plans/my-buddy-wrote-a-valiant-nebula.md`, approved by Rusty 2026-10-09.
